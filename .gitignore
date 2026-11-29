@@ -1,0 +1,34 @@
+# Ignore everything, then allow only what is meant to be public.
+*
+
+!.gitignore
+!README.md
+!LICENSE
+!CLAUDE.md
+!requirements.txt
+
+!.claude/
+!.claude/skills/
+!.claude/skills/make-reel/
+!.claude/skills/make-reel/SKILL.md
+!.claude/skills/make-reel/scripts/
+!.claude/skills/make-reel/scripts/*.py
+
+!assets/
+!assets/safe-zone.png
+
+!docs/
+!docs/*.jpg
+!docs/*.gif
+!docs/*.mp4
+
+!examples/
+!examples/exits/
+!examples/exits/*.json
+!examples/exits/*.md
+
+# Empty folders users drop files into
+!voiceovers/
+!voiceovers/.gitkeep
+!output/
+!output/.gitkeep
