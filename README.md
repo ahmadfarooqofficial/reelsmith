@@ -51,7 +51,7 @@ flowchart LR
 
 ## 🚀 Quick start
 
-**Requirements:** Python 3.10+, [FFmpeg](https://ffmpeg.org/download.html) on your PATH.
+**Requirements:** Python 3.10+, [FFmpeg](https://ffmpeg.org/download.html) on your PATH. Developed on Windows.
 
 ```bash
 git clone https://github.com/ahmadfarooqofficial/reelsmith.git
@@ -131,6 +131,20 @@ These came from many rounds of feedback on the first reel:
 9. **Effects go under the text,** so white stays white.
 10. **Beautiful beats old.** HD nature outperformed soft archive footage for this style.
 11. **Hooks vary.** Never open every reel the same way.
+
+## ✍️ Post captions
+
+A [caption template](.claude/skills/make-reel/captions.md) helps write post text that adds to the reel instead of repeating it.
+
+## 🗺️ Roadmap
+
+- [ ] Automatic `plan.json` from a transcript
+- [ ] Music-only quote reels
+- [ ] Urdu and Hindi captions
+- [ ] More typography sets
+- [ ] Tested on macOS and Linux
+
+Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 🎵 Music
 

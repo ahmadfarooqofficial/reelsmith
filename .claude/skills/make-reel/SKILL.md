@@ -30,6 +30,8 @@ First time on a machine: `pip install -r requirements.txt`, install FFmpeg, then
 11. **Render:** `python S/render.py plan.json final`.
 12. **Check** one frame per card near its end for overlaps and blending, and `ffprobe` the file.
 13. **Deliver** as `output/<slug>.mp4`.
+14. **Post caption:** follow `.claude/skills/make-reel/captions.md`, save it to
+    `test/<slug>/caption.txt` and show it to the owner. Never repeat the video's text.
 
 **Quote reel (no voiceover):** skip steps 2–4 and 7, and write `start`, `end` and line `t` by
 reading time. `render.py final` currently requires a `voice` file, so add a music-only audio

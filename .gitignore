@@ -5,12 +5,14 @@
 !README.md
 !LICENSE
 !CLAUDE.md
+!CONTRIBUTING.md
 !requirements.txt
 
 !.claude/
 !.claude/skills/
 !.claude/skills/make-reel/
 !.claude/skills/make-reel/SKILL.md
+!.claude/skills/make-reel/captions.md
 !.claude/skills/make-reel/scripts/
 !.claude/skills/make-reel/scripts/*.py
 

@@ -134,6 +134,14 @@ Shakespeare.
   left to right and needs adapting for Urdu.
 - Check the exact wording and author of any attributed quote against a reliable source.
 
+## Git and GitHub
+
+- Repository: `ahmadfarooqofficial/reelsmith` (public). `.gitignore` ignores everything except
+  listed files. Add an exception for each new file that should be public.
+- Commit and push only when the owner asks. Review the staged file list first.
+- The owner is the author. Add Claude as co-author with a `Co-Authored-By:` line at the end of
+  every commit message Claude writes.
+
 ## Tools and rules
 
 - FFmpeg / FFprobe, Python 3.10+ (`requirements.txt`). Fonts: `scripts/fetch_fonts.py`.
